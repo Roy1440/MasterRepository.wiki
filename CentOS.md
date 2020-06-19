@@ -18,6 +18,10 @@ disableにするコマンド
 
 
 ## 基本操作
+### Windowsを跨いでコピー、ペーストしたい
+調査中
+[参考](https://teratail.com/questions/187425)
+
 
 ## ソフトインストール
 
