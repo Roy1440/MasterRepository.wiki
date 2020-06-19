@@ -1,7 +1,6 @@
 ## 基本設定
 
 ### CUIで起動する方法
-
 設定状況を確認
 > systemctl list-unit-files
 
@@ -14,6 +13,7 @@ disableにするコマンド
 
 ### バージョン確認方法
 > cat /etc/redhat-release
+
 現在は8.1.1911(2020/6/20時点)
 
 
