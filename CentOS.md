@@ -10,6 +10,11 @@ md.serviceがdisabledのときCUIで起動する
 disableにするコマンド
 > $ sudo systemctl disable gdm.service
 
-
-
 [CUI起動方法](http://note.kurodigi.com/centos7-cuilaunch/)
+
+## ソフトインストール
+
+### yumとrpmの違い
+- rpmはパッケージ個々に管理する
+- yumはprmをまとめて管理する
+- 日常ではyumでリポジトリから依存関係を管理インストールする
