@@ -12,6 +12,11 @@ disableにするコマンド
 
 [CUI起動方法](http://note.kurodigi.com/centos7-cuilaunch/)
 
+### バージョン確認方法
+> cat /etc/redhat-release
+
+## 基本操作
+
 ## ソフトインストール
 
 ### yumとrpmの違い
