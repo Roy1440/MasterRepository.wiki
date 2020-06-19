@@ -19,8 +19,8 @@ disableにするコマンド
 
 ## 基本操作
 ### Windowsを跨いでコピー、ペーストしたい
-調査中
-[参考](https://teratail.com/questions/187425)
+どうしても使い勝手が悪いのでTera Termを用いてSSHでログインする
+[参考](https://hrroct.hatenablog.com/entry/2018/03/12/140151)
 
 
 ## ソフトインストール
