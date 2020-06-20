@@ -11,4 +11,14 @@ VirtualBoxの使い勝手が悪すぎてWindows上から気軽にVirtualBox上�
 ## 結果
 - WindowとCentOSの操作の切り替えが非常に楽になった
 - CUIでの操作はこれがベスト環境だと思った
-- GUIでの操作はできない(Xmingを使えばできるが、、、)
+- GUIでの操作はできない(Xmingを使えばできるが、、、
+
+## VirtualBoxとの接続方法
+### VirtualBox側の設定
+- ネットワークアダプター　割り当て方式 NAT
+- ポートフォワーディングルール　TCP ホストポート:2222 ゲストポート:22(well known port)
+
+### TeraTerm側の設定
+- TCP/IP 127.0.0.1:2222
+- TCPポート2222
+- SSH接続
