@@ -16,7 +16,7 @@ VirtualBoxの使い勝手が悪すぎてWindows上から気軽にVirtualBox上�
 ## VirtualBoxとの接続方法
 ### VirtualBox側の設定
 - ネットワークアダプター　割り当て方式 NAT
-- ポートフォワーディングルール　TCP ホストポート:2222 ゲストポート:22(well known port)
+- ポートフォワーディングルール　TCP ホストポート:2222 ゲストポート:22(SSHのwell known port)
 
 ### TeraTerm側の設定
 - TCP/IP 127.0.0.1:2222
