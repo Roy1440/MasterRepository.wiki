@@ -4,6 +4,17 @@ Microsoftが提供するエディタ。Visual StudioはIDEであるのに対し�
 ## Remote Development
 Remote Development機能を提供しておりクロスプラットフォームでソフトの開発を行える。リモートマシンにあるファイルをローカルマシンからVSCodeを通じて操作し、リモートマシンに実行させることができる
 
+## 設定ファイルについて
+- tasks.json (build instructions)
+  - ビルド時に実行する内容を指定する
+  - インクルードするフォルダを追加するときは-Iオプションを使う
+- launch.json (debugger settings)
+- c_cpp_properties.json (compiler path and IntelliSense settings)
+  - ここにあるIncludePathは、ワークスペースにないフォルダを追加するためにある。
+> You only need to add to the Include path array setting if your program includes header files that are not in your workspace or in the standard library path.
+
+[参考](https://code.visualstudio.com/docs/cpp/config-mingw)
+
 ## SSH接続方法
 CentOs on VirtualBoxにSSHで接続してみた。
 VirtualBoxの設定はTeraTermと同様
