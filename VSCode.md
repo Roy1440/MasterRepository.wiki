@@ -10,7 +10,7 @@ Remote Development機能を提供しておりクロスプラットフォーム�
   - インクルードするフォルダを追加するときは-Iオプションを使う
 - launch.json (debugger settings)
 - c_cpp_properties.json (compiler path and IntelliSense settings)
-  - ここにあるIncludePathは、ワークスペースにないフォルダを追加するためにある。
+  - ここにあるIncludePathは、IntelliSenseを機能させるためにある。例:F12でそのフォルダに飛ぶ等
 > You only need to add to the Include path array setting if your program includes header files that are not in your workspace or in the standard library path.
 
 [参考](https://code.visualstudio.com/docs/cpp/config-mingw)
