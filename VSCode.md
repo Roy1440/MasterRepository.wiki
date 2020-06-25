@@ -13,6 +13,8 @@ Remote Development機能を提供しておりクロスプラットフォーム�
   - ここにあるIncludePathは、IntelliSenseを機能させるためにある。例:F12でそのフォルダに飛ぶ等
 > You only need to add to the Include path array setting if your program includes header files that are not in your workspace or in the standard library path.
 
+.cを開いているときにF5を押すと実行するjsonファイルと変更内容が反映される気がする。。。
+
 [参考](https://code.visualstudio.com/docs/cpp/config-mingw)
 
 ## SSH接続方法
