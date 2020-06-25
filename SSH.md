@@ -16,4 +16,5 @@ SSLはWebサイトの表示を取り扱っているという点で異なる。
 
     ssh -i C:/Users/username/.ssh/id_rsa  name@localhost -p 2222
 
+
     [鍵認証で接続する](https://knowledge.sakura.ad.jp/3543/)
