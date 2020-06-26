@@ -43,6 +43,28 @@ Passward: $PASSWARD
 
 と設定する。
 パスワードはtrueと打てば、接続するたびに入力する仕様になるらしいが、うまくいかない。。
-暗号かぎを登録すればパスワード不要らしいが未確認
 
 [参考](https://qiita.com/niba2828/items/52bd7c54f19ac54695bb)
+
+
+## Remote Developmentについて
+
+.ssh/configを以下のように設定する
+```
+Host localhost
+    HostName 127.0.0.1
+    User USERNAME_ON_LINUX
+    Port 2222
+    IdentityFile C:/Users/USERNAME_ON_WINDOWS/.ssh/id_rsa
+```
+接続時に出てくるOSの選択画面でLINUXを選択すると繋がった。(この選択をしていなかったから最初繋がらなかったっぽい、、、)
+
+それでもつながらないときは以下の項目などを確認する
+- host側がインターネットが繋がること　ping google.co.jpなど
+  - 最初接続時、vscode serverをインストールするときに必要らしい
+- hostとclientがともにHTTPSに有効であること(Firewallの設定、そもそもインストールされているかどうか)
+
+[vscodeSSHの記載](https://code.visualstudio.com/docs/remote/ssh)
+
+[vscodeリモートのトラブルシューティングの記載](https://code.visualstudio.com/docs/remote/troubleshooting)
+
