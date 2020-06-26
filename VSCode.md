@@ -1,7 +1,17 @@
 ## 概要
-Microsoftが提供するエディタ。Visual StudioはIDEであるのに対して、VSCodeはエディタであり、欲しい機能を拡張機能としてインストールする。動作が軽い。
+Microsoftが提供するエディタ。IDEであるVisual Studioとは異なり、ビルドやデバッグを行うためには必要なソフトや拡張機能をインストールして各自で設定する必要がある。動作が軽い。
 
 ## 設定ファイルについて
+
+|名称|パス|フォルダ名|
+|-|-|-|
+|vscode全体のユーザー設定(規定値)|なし|なし|
+|vscode全体のユーザー設定|C:\Users\Username\AppData\Roaming\Code\Use|settings.json|
+|ワークスペースのユーザー設定|任意の場所|[${WorkSpaceFolder}].code-workspace内のsettings.json|
+|フォルダ単位のユーザー設定|フォルダ.vscode|settings.json|
+
+[参考](https://prius.cc/itya/20181218_vscode-workspace)
+
 - tasks.json (build instructions)
   - ビルド時に実行する内容を指定する
   - インクルードするフォルダを追加するときは-Iオプションを使う
