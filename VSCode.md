@@ -12,26 +12,42 @@ Microsoftが提供するエディタ。IDEであるVisual Studioとは異なり�
 
 [参考](https://prius.cc/itya/20181218_vscode-workspace)
 
+
 - tasks.json (build instructions)
   - ビルド時に実行する内容を指定する
   - インクルードするフォルダを追加するときは-Iオプションを使う
+
+
 - launch.json (debugger settings)
+
+
 - c_cpp_properties.json (compiler path and IntelliSense settings)
   - ここにあるIncludePathは、IntelliSenseを機能させるためにある。例:F12でそのフォルダに飛ぶ等
+
 > You only need to add to the Include path array setting if your program includes header files that are not in your workspace or in the standard library path.
 
 .cを開いているときにF5を押すと実行するjsonファイルと変更内容が反映される気がする。。。
 
 [参考](https://code.visualstudio.com/docs/cpp/config-mingw)
 
+
+
+
 ## SSH接続方法
+
 CentOs on VirtualBoxにSSHで接続してみた。
+
+
 VirtualBoxの設定はTeraTermと同様
+
+
 
 VScodeのターミナルから
 > ssh $USER@localhost -p 2222
 
 で接続できることを確認する。
+
+
 
 次にSSH FSをインストールしてコマンドパレットに
 
