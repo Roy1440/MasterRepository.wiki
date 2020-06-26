@@ -1,9 +1,6 @@
 ## 概要
 Microsoftが提供するエディタ。Visual StudioはIDEであるのに対して、VSCodeはエディタであり、欲しい機能を拡張機能としてインストールする。動作が軽い。
 
-## Remote Development
-Remote Development機能を提供しておりクロスプラットフォームでソフトの開発を行える。リモートマシンにあるファイルをローカルマシンからVSCodeを通じて操作し、リモートマシンに実行させることができる
-
 ## 設定ファイルについて
 - tasks.json (build instructions)
   - ビルド時に実行する内容を指定する
@@ -48,6 +45,8 @@ Passward: $PASSWARD
 
 
 ## Remote Developmentについて
+
+Remote Development機能を提供しておりクロスプラットフォームでソフトの開発を行える。リモートマシンにあるファイルをローカルマシンからVSCodeを通じて操作し、リモートマシンに実行させることができる
 
 .ssh/configを以下のように設定する
 ```
