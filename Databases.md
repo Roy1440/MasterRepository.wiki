@@ -1,3 +1,10 @@
+## 設定データの格納場所
+> /etc/my.cnf.d
+
+## データベースのデータ格納場所
+- mysql_server.cnfを見れば分かる
+> datadir=/var/lib/mysql
+
 ## Mysql8.0のレファレンスマニュアル
 > https://dev.mysql.com/doc/refman/8.0/en/
 
@@ -32,3 +39,15 @@ mysqlの代替案
 
 代替案として挙げられているLAST_INSERT_IDの挙動に関して
 > http://sairoutine.hatenablog.com/entry/2015/01/25/010557
+
+## ストレージエンジンとは
+- データ処理をするときに、実データにアクセスするための機能部分のこと
+  - MySQLでは「MySQLサーバ」もしくは「MySQLデーモン」という
+  - ストレージエンジンをテーブルごとに選択できるのがMySQLの特徴
+> https://thinkit.co.jp/free/article/0608/1/1/
+
+## 表毎にストレージエンジンを確認する
+```
+show table status \G
+```
+Gは縦に表示する
