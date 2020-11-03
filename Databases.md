@@ -1,4 +1,7 @@
 ## Primary keyを設定する
 キーはblob/text型は使えない(可変長のデータ)
+次のようにキーに設定したいカラムの長さを設定する必要がある
+
+```
 alter table restaurants add primary key (no(8));
-のように設定する必要がある
+```
