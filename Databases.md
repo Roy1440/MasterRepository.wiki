@@ -7,5 +7,13 @@
 次のようにキーに設定したいカラムの長さを設定する必要がある
 
 ```
-alter table tablename add primary key (column(8));
+ALTER TABLE columnname ADD PRIMARY KEY (column(8));
+```
+
+## カラムの順序を変更する
+```
+ALTER TABLE column MODIFY no TEXT FIRST;
+```
+```
+ALTER TABLE column MODIFY no TEXT AFTER precoulmn;
 ```
