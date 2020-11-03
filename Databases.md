@@ -7,5 +7,5 @@
 次のようにキーに設定したいカラムの長さを設定する必要がある
 
 ```
-alter table restaurants add primary key (no(8));
+alter table tablename add primary key (column(8));
 ```
