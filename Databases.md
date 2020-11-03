@@ -22,3 +22,13 @@ ALTER TABLE column MODIFY no TEXT FIRST;
 ```
 ALTER TABLE column MODIFY no TEXT AFTER precoulmn;
 ```
+
+## シーケンスに関して
+- Mysqlには無い(AUTO_INCREMENTが使える)
+- 自動で採番するときなどに使う
+
+mysqlの代替案
+> https://qiita.com/Nyokki/items/c68dddff2368c557c4bf
+
+代替案として挙げられているLAST_INSERT_IDの挙動に関して
+> http://sairoutine.hatenablog.com/entry/2015/01/25/010557
