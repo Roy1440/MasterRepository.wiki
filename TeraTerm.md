@@ -20,5 +20,6 @@ VirtualBoxの使い勝手が悪すぎてWindows上から気軽にVirtualBox上�
 
 ### TeraTerm側の設定
 - TCP/IP 127.0.0.1:2222
+  - ipconfigのVirtual boxのところのIPv4アドレスでも良い
 - TCPポート2222
 - SSH接続
