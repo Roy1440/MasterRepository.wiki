@@ -20,8 +20,10 @@
     - localhostで別のポート番号を指定していたから！？
 
 > https://qiita.com/shizuma/items/2b2f873a0034839e47ce
+
 > git pull git@github.com:Roy1440/MasterRepository.wiki.git
 
+> https://yoshiyoshifujii.hatenablog.com/entry/2014/08/12/230144
 
 
 ## vscodeとの連携(工事中)
