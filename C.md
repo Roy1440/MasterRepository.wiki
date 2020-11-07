@@ -3,6 +3,11 @@
 #include        <pthread.h>
 ```
 > http://www.ncad.co.jp/~komata/c-kouza28.htm
+> https://aeroastro.sd.tmu.ac.jp/hydrodynamics/main/colums/CPP/pthread.html
 
 ## Sleep系関数　Linux
 > http://linuxc.info/time/time6.html
+
+## コンパイル
+
+> cc main.c -o main -lpthread
