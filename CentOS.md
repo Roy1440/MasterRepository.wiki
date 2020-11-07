@@ -1,6 +1,6 @@
 ## 基本設定
 
-### CUIで起動する方法
+### CLIで起動する方法
 設定状況を確認
 > systemctl list-unit-files
 
