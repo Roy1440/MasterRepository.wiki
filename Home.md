@@ -9,6 +9,7 @@
 
 ## Languages
 - [MarkDown](https://github.com/Roy1440/MasterRepository/wiki/MarkDown)
+- [C](https://github.com/Roy1440/MasterRepository/wiki/C)
 
 ## Languages
 - [Databases](https://github.com/Roy1440/MasterRepository/wiki/Databases)
