@@ -6,3 +6,17 @@
 ## 設定
 ### 表示画面が小さい
 設定>ディスプレイ>表示倍率を変更すれば大きくすることができる
+
+## マウスをシームレスにする
+Guiest Additionsをインストールする
+マウスのずれが無くなりパフォーマンスが向上するのでほぼ必須の機能
+以下のパッケージをインストールする
+```
+sudo yum groupinstall "Development Tools"
+Sudo yum install kernel-devel kernel-headers
+```
+Virtual boxメニューのデバイスからGuest additionsの挿入を選択する
+
+## windowサイズを可変にする
+設定の表示>スケールモードを選択
+右Ctrl + Cで解除することができる
