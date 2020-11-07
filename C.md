@@ -11,3 +11,8 @@
 ## コンパイル
 
 > cc main.c -o main -lpthread
+> http://www.ysr.net.it-chiba.ac.jp/data/cc.html
+
+## Makefile
+
+> http://www.unixuser.org/~euske/doc/makefile/
