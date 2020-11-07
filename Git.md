@@ -1,6 +1,5 @@
 # GitHubとの連携
-## GitWikiをGitと連携させる
-
+## SSHで接続する方法
 SSHで接続しないとリモートレポジトリにプッシュすることはできない
 
 ### 秘密鍵と公開鍵を生成する
@@ -42,9 +41,23 @@ Host github.com
 ```
 $ chmod 600 ~/.ssh/config
 ```
+
+### SSHで接続する
+```
+$ ssh -T git@github.com
+Hi mackerel7! You've successfully authenticated, but GitHub does not provide shell access.
+```
+
 参考URL
 > https://qiita.com/shizuma/items/2b2f873a0034839e47ce
 
 > git pull git@github.com:Roy1440/MasterRepository.wiki.git
 
 > https://yoshiyoshifujii.hatenablog.com/entry/2014/08/12/230144
+
+## GitHubWikiと連携する方法
+### リポジトリパスに別名を設定する
+```
+git remote add git@github.com:Roy1440/MasterRepository.wiki.git
+```
+
