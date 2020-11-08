@@ -22,3 +22,6 @@
 ## Makefile
 
 > http://www.unixuser.org/~euske/doc/makefile/
+
+インクルードファイル依存関係解決
+> http://auewe.hatenablog.com/entry/2017/02/08/195625
