@@ -65,8 +65,8 @@ HEADS	= $(wildcard *.h)
 CPPH	= $(wildcard *.cpp, *.h)
 OBJS	= $(patsubst %.cpp, %.o, $(SRC))
 DPNDS	= $(patsubst %.cpp, %.d, $(OBJS))
-CFLAGS  = -g -MMD
-INCLUDES = -I/home/USR/work/pthread
+CFLAGS  = -g -MMD -MP
+INCLUDES = -I /home/USR/work/pthread
 LDFLAGS	= -l
 LIBS	= pthread
 PROGRAM	= main
@@ -74,11 +74,11 @@ PROGRAM	= main
 
 # 生成規則部
 $(PROGRAM)	:$(OBJS) $(LIBS)
-	$(CC) -o $@ $^ $(LDFLAGS)
+	$(CC) -o $@ $(OBJS) $(LDFLAGS)
 
 # サフィックスルール
-.cpp.o:
-	$(CC) $(CFLAGS) $(INCLUDES) -o $@ -c $< 
+%.o: %.cpp
+	$(CC) $(CFLAGS) $(INCLUDES) -o $@ -c $<
 
 # ファイル削除用ターゲット
 .PHONY: clean
@@ -86,5 +86,3 @@ clean:
 	$(RM) $(PROGRAM) $(OBJS)
 
 -include $(DPNDS)
-
-```
