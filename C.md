@@ -16,6 +16,9 @@
 
 > http://www.ysr.net.it-chiba.ac.jp/data/cc.html
 
+- 定義されていない参照
+  - リンクしているか確認
+
 ## Makefile
 
 > http://www.unixuser.org/~euske/doc/makefile/
