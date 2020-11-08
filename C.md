@@ -11,6 +11,9 @@
 ## コンパイル
 
 > cc main.c -o main -lpthread
+
+> g++ -o main main.cpp  MultiThreadIf.cpp StartupThread.cpp -I /home/USERNAME/work/pthread -lpthread
+
 > http://www.ysr.net.it-chiba.ac.jp/data/cc.html
 
 ## Makefile
