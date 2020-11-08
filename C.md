@@ -54,3 +54,37 @@ $(PROGRAM): $(OBJS)
 clean:
 	$(RM) $(PROGRAM) $(OBJS)
 ```
+
+```
+# Makefile
+
+# マクロ定義
+CC	= g++
+SRC		= $(wildcard *.cpp)
+HEADS	= $(wildcard *.h)
+CPPH	= $(wildcard *.cpp, *.h)
+OBJS	= $(patsubst %.cpp, %.o, $(SRC))
+DPNDS	= $(patsubst %.cpp, %.d, $(OBJS))
+CFLAGS  = -g -MMD
+INCLUDES = -I/home/USR/work/pthread
+LDFLAGS	= -l
+LIBS	= pthread
+PROGRAM	= main
+
+
+# 生成規則部
+$(PROGRAM)	:$(OBJS) $(LIBS)
+	$(CC) -o $@ $^ $(LDFLAGS)
+
+# サフィックスルール
+.cpp.o:
+	$(CC) $(CFLAGS) $(INCLUDES) -o $@ -c $< 
+
+# ファイル削除用ターゲット
+.PHONY: clean
+clean:
+	$(RM) $(PROGRAM) $(OBJS)
+
+-include $(DPNDS)
+
+```
