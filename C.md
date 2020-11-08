@@ -55,6 +55,11 @@ clean:
 	$(RM) $(PROGRAM) $(OBJS)
 ```
 
+
+> http://boysenberrypi.hatenadiary.jp/entry/2014/03/15/113703
+
+
+動かない
 ```
 # Makefile
 
