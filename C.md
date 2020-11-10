@@ -56,9 +56,6 @@ clean:
 ```
 
 
-> http://boysenberrypi.hatenadiary.jp/entry/2014/03/15/113703
-
-
 動かない
 ```
 # Makefile
@@ -91,3 +88,7 @@ clean:
 	$(RM) $(PROGRAM) $(OBJS)
 
 -include $(DPNDS)
+
+```
+最終的にこのページを参考に動くようにした
+> http://boysenberrypi.hatenadiary.jp/entry/2014/03/15/113703
