@@ -34,3 +34,6 @@ disableにするコマンド
 ## ポートの開き方について
 - HTTPDやHTTPSはデフォルトではオープンになっていないため、ファイアウォールを設定する必要がある
 [設定手順](https://eng-entrance.com/linux-centos-port)
+
+## シグナルについて
+[シグナル](https://harasou.jp/2017/01/23/linux-signal/)
