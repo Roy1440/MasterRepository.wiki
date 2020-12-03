@@ -16,3 +16,6 @@
 
 ## Communications
 - [SSH](https://github.com/Roy1440/MasterRepository/wiki/SSH)
+
+## Server
+- [HTTP](https://github.com/Roy1440/MasterRepository/wiki/Server)
