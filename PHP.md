@@ -1,1 +1,3 @@
-http://localhost:portnum/phpinfo.php
+```
+localhost:portnum/phpinfo.php
+```
