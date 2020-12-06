@@ -65,3 +65,6 @@ mysqlの代替案
 show table status \G
 ```
 Gは縦に表示する
+
+## mysqlとPHPの連携
+> https://blog.codecamp.jp/php-mysql
