@@ -12,6 +12,9 @@
 |使い方|コマンド|
 |-|-|
 |ログイン|mysql -u USENAME -p|
+|データベース一覧|show databases|
+|テーブル一覧|show tables|
+
 
 
 ## Primary keyを設定する
