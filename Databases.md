@@ -14,8 +14,14 @@
 |ログイン|mysql -u USENAME -p|
 |データベース一覧|show databases;|
 |テーブル一覧|show tables;|
+|データベース作成|create database NAME;|
+|データベース削除|drop database NAME;|
+|データベース切り替え|use NAME;|
+|現在のデータベース確認|select database();|
+|テーブルの構造を見る|desc NAME;|
 
-
+## データベースの大文字小文字について
+- データベースの大文字と小文字は区別されない
 
 ## Primary keyを設定する
 
