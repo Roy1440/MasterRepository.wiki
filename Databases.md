@@ -9,11 +9,10 @@
 > https://dev.mysql.com/doc/refman/8.0/en/
 
 ## 使い方
-```
 |使い方|コマンド|
 |-|-|
-|a|a|
-```
+|ログイン|mysql -u USENAME -p|
+
 
 ## Primary keyを設定する
 
