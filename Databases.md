@@ -8,6 +8,12 @@
 ## Mysql8.0のレファレンスマニュアル
 > https://dev.mysql.com/doc/refman/8.0/en/
 
+## 使い方
+```
+|使い方|コマンド|
+|-|-|
+|a|a|
+```
 
 ## Primary keyを設定する
 
