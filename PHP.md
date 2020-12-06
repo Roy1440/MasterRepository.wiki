@@ -1,0 +1,1 @@
+http://localhost:portnum/phpinfo.php
