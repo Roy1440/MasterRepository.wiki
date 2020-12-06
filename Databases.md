@@ -12,8 +12,8 @@
 |使い方|コマンド|
 |-|-|
 |ログイン|mysql -u USENAME -p|
-|データベース一覧|show databases|
-|テーブル一覧|show tables|
+|データベース一覧|show databases;|
+|テーブル一覧|show tables;|
 
 
 
