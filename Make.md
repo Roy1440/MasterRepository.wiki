@@ -1,6 +1,9 @@
 
 ## Makefile
+使い方サイト
+> https://www.ecoop.net/coop/translated/GNUMake3.77/make_toc.jp.html
 
+参考サイト
 > http://www.unixuser.org/~euske/doc/makefile/
 
 インクルードファイル依存関係解決
