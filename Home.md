@@ -14,8 +14,6 @@
 - [C](https://github.com/Roy1440/MasterRepository/wiki/C)
 - [PHP](https://github.com/Roy1440/MasterRepository/wiki/PHP)
 
-## Communications
-- [SSH](https://github.com/Roy1440/MasterRepository/wiki/SSH)
-
-## Server
+## Protocols
 - [HTTP](https://github.com/Roy1440/MasterRepository/wiki/Server)
+- [SSH](https://github.com/Roy1440/MasterRepository/wiki/SSH)
