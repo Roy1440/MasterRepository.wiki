@@ -3,7 +3,10 @@
 使い方サイト
 > https://www.ecoop.net/coop/translated/GNUMake3.77/make_toc.jp.html
 
-
+## Makefileで実現したいこと
+- 自動的にビルドしてほしい
+- 依存関係を抽出して、必要なコンパイルのみ行ってほしい
+- ライブラリが更新されても、自動的にリンクしてほしい(以下のmakefiledeでできているのか未確認)
 
 ## CentOSで実行確認できたMakefile
 参考サイト
