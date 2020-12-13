@@ -90,33 +90,3 @@ clean:
 
 .PHONY: all clean
 ```
-
-
-```
-# Makefile
-
-# マクロ定義
-CC	= g++
-SRC		= $(wildcard *.cpp)
-HEADS	= $(wildcard *.h)
-CPPH	= $(wildcard *.cpp, *.h)
-OBJS	= $(patsubst %.cpp, %.o, $(SRC))
-DPNDS	= $(patsubst %.cpp, %.d. $(SRC))
-CFLAGS  = -I/home/USRNAME/work/pthread 
-LIBS	= -lpthread
-PROGRAM	= main
-
-
-# 生成規則部
-$(PROGRAM): $(OBJS)
-	$(CC) -o $@ $(OBJS) $(LIBS)
-
-# サフィックスルール
-.cpp.o:
-	$(CC) $(CFLAGS) -c $<
-
-# ファイル削除用ターゲット
-.PHONY: clean
-clean:
-	$(RM) $(PROGRAM) $(OBJS)
-```
