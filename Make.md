@@ -90,3 +90,7 @@ clean:
 
 .PHONY: all clean
 ```
+
+## Makefile作成を自動作成ツール
+- cmake
+- automake等
