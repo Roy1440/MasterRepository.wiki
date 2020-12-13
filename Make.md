@@ -3,16 +3,59 @@
 使い方サイト
 > https://www.ecoop.net/coop/translated/GNUMake3.77/make_toc.jp.html
 
+
+
+## CentOSで実行確認できたMakefile
 参考サイト
 > http://www.unixuser.org/~euske/doc/makefile/
 
 インクルードファイル依存関係解決
 > http://auewe.hatenablog.com/entry/2017/02/08/195625
+```
+# Makefile
+
+# マクロ定義
+CC      = g++
+CFLAGS  = -g -MMD -MP
+LDFLAGS = -lpthread
+LIBS    = 
+INCLUDE = -I .
+SRC_DIR = ./src
+OBJ_DIR = ./build
+SOURCES = $(shell ls $(SRC_DIR)/*.cpp) 
+OBJS    = $(subst $(SRC_DIR),$(OBJ_DIR), $(SOURCES:.cpp=.o))
+TARGET  = Server
+DEPENDS = $(OBJS:.o=.d)
+
+all: $(TARGET)
+
+$(TARGET): $(OBJS)
+	$(CC) -o $@ $(OBJS) $(LDFLAGS)
+
+$(OBJ_DIR)/%.o: $(SRC_DIR)/%.cpp 
+	@if [ ! -d $(OBJ_DIR) ]; \
+		then echo "mkdir -p $(OBJ_DIR)"; mkdir -p $(OBJ_DIR); \
+		fi
+	$(CC) $(CFLAGS) $(INCLUDE) -o $@ -c $< 
+
+clean:
+	$(RM) $(OBJS) $(TARGET) $(DEPENDS)
+
+-include $(DEPENDS)
+
+.PHONY: all clean
+```
+
+## WindowsでMakefileを動かす
+- Make for windowsからダウンロード
+  - Complete package, except sourcesからダウンロード
+> http://gnuwin32.sourceforge.net/packages/make.htm
+
+上記のMakefileはWindoesでは動かなかったので以下のMakefileで動くようにした
 
 Windows10でも動作できたMakefile
 - SHELL(command)関数を使うとうまくいかない。commandで実行させる処理によってできないやつがある？(echoはできるがlsは無理だった)
 - 条件分岐はとりあえずコメントアウトした(！の使い方が間違えていると怒られた)
-
 ```
 # Makefile
 
