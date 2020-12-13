@@ -59,6 +59,7 @@ clean:
 Windows10でも動作できたMakefile
 - SHELL(command)関数を使うとうまくいかない。commandで実行させる処理によってできないやつがある？(echoはできるがlsは無理だった)
 - 条件分岐はとりあえずコメントアウトした(！の使い方が間違えていると怒られた)
+- ターゲットファイルは.exeをつける
 ```
 # Makefile
 
@@ -72,7 +73,7 @@ SRC_DIR = ./src
 OBJ_DIR = ./build
 SOURCES = $(wildcard $(SRC_DIR)/*.cpp)
 OBJS    = $(subst $(SRC_DIR),$(OBJ_DIR), $(SOURCES:.cpp=.o))
-TARGET  = main
+TARGET  = main.exe
 DEPENDS = $(OBJS:.o=.d)
 
 all: $(TARGET)
