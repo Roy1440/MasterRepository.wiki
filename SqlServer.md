@@ -34,7 +34,10 @@ Driver for PHPをインストールすることでPHPからSQL Serverにアク�
 1. phpinfoより、PHPのバージョンとNot thread safeかthread safeかを確認する。
 2. 上記に合致するdllをC:\php\extにコピーする。(例:php_pdo_sqlsrv_74_ts_x64.dll,php_sqlsrv_74_ts_x64.dll)
 3. php.ini-developmentを同じディレクトリにコピーしてphp.iniに名前を変更する。
-4. php.iniに以下の二行を追加する。(extensionが羅列されている一番下でよい)
+4. php.iniに以下を追加する。(extensionが羅列されている一番下でよい)
+```
+extension_dir = "c:\PHP\ext"  
+```
 ```
 extension=php_pdo_sqlsrv_74_ts_x64.dll
 extension=php_sqlsrv_74_ts_x64.dll
