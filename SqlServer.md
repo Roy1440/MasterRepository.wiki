@@ -39,3 +39,44 @@ Driver for PHPをインストールすることでPHPからSQL Serverにアク�
 extension=php_pdo_sqlsrv_74_ts_x64.dll
 extension=php_sqlsrv_74_ts_x64.dll
 ```
+
+こんな感じで書けば、データベースにアクセスできる(作成途中)
+```
+<?php
+ini_set('mbstring.internal_encoding' , 'Shift-JIS');
+$serverName = "DESKTOP-AU5E8D9\SQLEXPRESS";
+$connectionInfo = array( 
+     "UID" => "userid",
+     "PWD" => "passwprd",
+     "Database" => "databasename",
+     "CharacterSet" => "UTF-8" 
+);
+
+$conn = sqlsrv_connect( $serverName, $connectionInfo );
+
+if( $conn === false ){
+     echo "Cound not connect.\n";
+     echo "aa $conn";
+     die( print_r( sqlsrv_errors(), true));
+}
+
+echo "sql server connected!.\n";
+
+$tsql = 
+     "SELECT *
+     FROM dbo.MachineStatusLog";
+
+$stmt = sqlsrv_query( $conn, $tsql );
+
+if( !$stmt ) {
+     die( print_r( sqlsrv_errors(), true));
+}
+
+while( $row = sqlsrv_fetch_array( $stmt, SQLSRV_FETCH_NUMERIC)) {
+     echo "$row[1] ($row[2])\n";
+}
+
+sqlsrv_free_stmt($stmt);
+sqlsrv_close($conn);
+?>
+```
