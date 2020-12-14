@@ -1,6 +1,7 @@
 ## Sql Server Configurator
 以下サイトからExpress版をダウンロードする。
 > https://www.microsoft.com/ja-jp/sql-server/sql-server-downloads
+
 Express版は小規模向けの無料エディションであり、一部の機能制限がある。
 - 定期バックアップなどのメンテナスプランが使えない
 - メール機能が使えない
@@ -20,3 +21,8 @@ SQL ServerはリモートでSQL Serverにログインするときに使用する
 ### ハマりポイント
 SQL Server認証はサーバーのプロパティのセキュリティから認証方式をSQL serverにしないとできない
 ConfiguratorからTCPを有効にしてあげる必要がある。(固定ポート1433)
+
+## セキュリティについて
+各テーブルにはアクセスできるユーザをセキュリティ項目から逐一設定する必要がある。
+また各テーブルに対して操作できる権限も設定してあげる必要があり、データベースロールにユーザ名を登録する必要がある。
+(例：読み取りSELECTするだけ→db_datareaderにユーザーを追加)
