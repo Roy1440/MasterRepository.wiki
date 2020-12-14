@@ -25,5 +25,17 @@ ConfiguratorからTCPを有効にしてあげる必要がある。(固定ポー�
 ## セキュリティについて
 各テーブルにはアクセスできるユーザをセキュリティ項目から逐一設定する必要がある。
 また各テーブルに対して操作できる権限も設定してあげる必要があり、データベースロールにユーザ名を登録する必要がある。
-
 (例：読み取りSELECTするだけ→db_datareaderにユーザーを追加)
+
+## PHPを使うには
+Driver for PHPをインストールすることでPHPからSQL Serverにアクセスできるようになる。
+> https://docs.microsoft.com/ja-jp/sql/connect/php/microsoft-php-driver-for-sql-server?view=sql-server-ver15
+
+1. phpinfoより、PHPのバージョンとNot thread safeかthread safeかを確認する。
+2. 上記に合致するdllをC:\php\extにコピーする。(例:php_pdo_sqlsrv_74_ts_x64.dll,php_sqlsrv_74_ts_x64.dll)
+3. php.ini-developmentを同じディレクトリにコピーしてphp.iniに名前を変更する。
+4. php.iniに以下の二行を追加する。(extensionが羅列されている一番下でよい)
+```
+extension=php_pdo_sqlsrv_74_ts_x64.dll
+extension=php_sqlsrv_74_ts_x64.dll
+```
