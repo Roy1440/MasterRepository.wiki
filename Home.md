@@ -1,6 +1,6 @@
 ## Applications
 - [CentOs](https://github.com/Roy1440/MasterRepository/wiki/CentOS)
-- [Mysql](https://github.com/Roy1440/MasterRepository/wiki/Databases)
+- [Mysql](https://github.com/Roy1440/MasterRepository/wiki/Mysql)
 - [Git](https://github.com/Roy1440/MasterRepository/wiki/Git)
 - [GitHub](https://github.com/Roy1440/MasterRepository/wiki/GitHub)
 - [Make](https://github.com/Roy1440/MasterRepository/wiki/Make)
