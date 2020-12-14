@@ -1,0 +1,22 @@
+## Sql Server Configurator
+以下サイトからExpress版をダウンロードする。
+> https://www.microsoft.com/ja-jp/sql-server/sql-server-downloads
+Express版は小規模向けの無料エディションであり、一部の機能制限がある。
+- 定期バックアップなどのメンテナスプランが使えない
+- メール機能が使えない
+
+## Sql Server Management Studio
+Sqlのテーブルを作成したりするソフト。
+Configurratorのインストールの誘導に従えば、このソフトもインストールすることができる。
+
+## ログインについて
+以下の種類がある
+- Windows認証
+- SQL Server認証
+
+Windows認証は(恐らくログインしようとしているPCがサーバー本体であれば)ログインIDやパスワードがなくてもログインできる。
+SQL ServerはリモートでSQL Serverにログインするときに使用する。IDとパスワードが必要。
+
+### ハマりポイント
+SQL Server認証はサーバーのプロパティのセキュリティから認証方式をSQL serverにしないとできない
+ConfiguratorからTCPを有効にしてあげる必要がある。(固定ポート1433)
