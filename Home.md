@@ -4,6 +4,7 @@
 - [Git](https://github.com/Roy1440/MasterRepository/wiki/Git)
 - [GitHub](https://github.com/Roy1440/MasterRepository/wiki/GitHub)
 - [Make](https://github.com/Roy1440/MasterRepository/wiki/Make)
+- [SQLserver](https://github.com/Roy1440/MasterRepository/wiki/SqlServer)
 - [TeraTerm](https://github.com/Roy1440/MasterRepository/wiki/TeraTerm)
 - [VirtualBox](https://github.com/Roy1440/MasterRepository/wiki/VirtualBox)
 - [VSCode](https://github.com/Roy1440/MasterRepository/wiki/VSCode)
