@@ -45,4 +45,6 @@ disableにするコマンド
 
 - ./configure
 > ./configure --prefix=/usr/local
+> $ ./configure --prefix=/usr/local --with-gmp=/usr/local --with-mpfr=/usr/local
+
 各種システムコールやライブラリなどが揃っているかどうかを自動的にチェックして、適切な Makefile を生成してくれる。
