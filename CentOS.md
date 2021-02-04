@@ -44,5 +44,5 @@ disableにするコマンド
 カレントディレクトリに保存される
 
 - ./configure
-
+> ./configure --prefix=/usr/local
 各種システムコールやライブラリなどが揃っているかどうかを自動的にチェックして、適切な Makefile を生成してくれる。
