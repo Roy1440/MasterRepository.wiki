@@ -1,3 +1,4 @@
+複数のcsvを横方向に結合する処理
 ```
 import os
 import csv
